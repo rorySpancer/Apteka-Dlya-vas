@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аптека «Для Вас» — Нижневартовск, Лангепас, Мегион</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="#" class="header-banner-slot" data-tab="home" title="На главную">
+                    <!-- Раскомментируй img, когда закинешь их фирменный баннер -->
+                    <!-- <img src="banner.png" alt="Аптека Для Вас" class="brand-banner-img"> -->
+                    <div class="banner-placeholder">
+                        <span class="banner-placeholder-tag">МЕСТО ПОД ФИРМЕННЫЙ БАННЕР</span>
+                        <span class="banner-placeholder-hint">Сюда встанет оригинальная шапка «АПТЕКА Для Вас»</span>
+                    </div>
+                </a>
+
+                                <div class="header-actions">
+                    <!-- 3 кнопки-ссылки: ВК, Почта, Контакты -->
+                    <div class="quick-links">
+                        <a href="https://vk.com" target="_blank" rel="noopener" class="icon-action-btn" title="Мы ВКонтакте" aria-label="ВКонтакте">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
+                            </svg>
+                        </a>
+
+                        <a href="mailto:info@aptekanv.ru" class="icon-action-btn" title="Написать на почту" aria-label="Написать на почту">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </a>
+
+                        <button type="button" class="icon-action-btn" data-tab="contacts-clients" title="Перейти в контакты" aria-label="Контакты">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <a href="tel:+73466422180" class="phone-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>8 (3466) 42-21-80</span>
+                    </a>
+
+                    <button class="burger-btn" id="openMenuBtn" aria-label="Открыть меню">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                            <line x1="3" y1="18" x2="21" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <nav class="nav-bar">
+            <div class="container">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <button class="nav-item-btn active" data-tab="home">Главная</button>
+                    </li>
+
+                    <!-- О НАС + Награды -->
+                    <li class="nav-item has-dropdown">
+                        <button class="nav-item-btn" data-tab="about">О нас ▾</button>
+                        <ul class="dropdown-menu">
+                            <li><button class="dropdown-btn" data-tab="about">О компании</button></li>
+                            <li><button class="dropdown-btn" data-tab="about-awards">Награды и документы</button></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="news">Новости</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="new-items">Новинки</button>
+                    </li>
+
+                    <!-- АКЦИИ + 3 города -->
+                    <li class="nav-item has-dropdown">
+                        <button class="nav-item-btn" data-tab="promos-nv">Акции ▾</button>
+                        <ul class="dropdown-menu">
+                            <li><button class="dropdown-btn" data-tab="promos-nv">Нижневартовск</button></li>
+                            <li><button class="dropdown-btn" data-tab="promos-langepas">Лангепас</button></li>
+                            <li><button class="dropdown-btn" data-tab="promos-megion">Мегион</button></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="discounts">Система скидок</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="phytobar">Фитобар</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="vacancies">Вакансии</button>
+                    </li>
+
+                    <!-- КОНТАКТЫ + Партнерам / Клиентам -> Жалобы -->
+                    <li class="nav-item has-dropdown">
+                        <button class="nav-item-btn" data-tab="contacts-clients">Контакты ▾</button>
+                        <ul class="dropdown-menu">
+                            <li><button class="dropdown-btn" data-tab="contacts-partners">Партнерам</button></li>
+                            <li class="has-subdropdown">
+                                <button class="dropdown-btn" data-tab="contacts-clients">Клиентам ▸</button>
+                                <ul class="subdropdown-menu">
+                                    <li><button class="dropdown-btn" data-tab="contacts-clients">Адреса аптек</button></li>
+                                    <li><button class="dropdown-btn" data-tab="contacts-feedback">Жалобы и предложения</button></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="nav-item-btn" data-tab="quality">Качество</button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- МОБИЛЬНОЕ МЕНЮ-АККОРДЕОН -->
+    <div class="mobile-menu-overlay" id="menuOverlay"></div>
+    <aside class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <span class="drawer-title">Разделы аптеки</span>
+            <button class="close-btn" id="closeMenuBtn" aria-label="Закрыть меню">&times;</button>
+        </div>
+        <div class="drawer-nav">
+            <button class="drawer-btn active" data-tab="home">Главная</button>
+
+            <div class="drawer-group">
+                <div class="drawer-group-row">
+                    <button class="drawer-btn" data-tab="about">О нас</button>
+                    <button class="accordion-toggle" aria-label="Подменю">▾</button>
+                </div>
+                <div class="drawer-sub">
+                    <button class="drawer-sub-btn" data-tab="about-awards">Награды и документы</button>
+                </div>
+            </div>
+
+            <button class="drawer-btn" data-tab="news">Новости</button>
+            <button class="drawer-btn" data-tab="new-items">Новинки</button>
+
+            <div class="drawer-group">
+                <div class="drawer-group-row">
+                    <button class="drawer-btn" data-tab="promos-nv">Акции</button>
+                    <button class="accordion-toggle" aria-label="Подменю">▾</button>
+                </div>
+                <div class="drawer-sub">
+                    <button class="drawer-sub-btn" data-tab="promos-nv">Нижневартовск</button>
+                    <button class="drawer-sub-btn" data-tab="promos-langepas">Лангепас</button>
+                    <button class="drawer-sub-btn" data-tab="promos-megion">Мегион</button>
+                </div>
+            </div>
+
+            <button class="drawer-btn" data-tab="discounts">Система скидок</button>
+            <button class="drawer-btn" data-tab="phytobar">Фитобар</button>
+            <button class="drawer-btn" data-tab="vacancies">Вакансии</button>
+
+            <div class="drawer-group">
+                <div class="drawer-group-row">
+                    <button class="drawer-btn" data-tab="contacts-clients">Контакты</button>
+                    <button class="accordion-toggle" aria-label="Подменю">▾</button>
+                </div>
+                <div class="drawer-sub">
+                    <button class="drawer-sub-btn" data-tab="contacts-partners">Партнерам</button>
+                    <button class="drawer-sub-btn" data-tab="contacts-clients">Клиентам (Адреса)</button>
+                    <button class="drawer-sub-btn drawer-sub-deep" data-tab="contacts-feedback">↳ Жалобы и предложения</button>
+                </div>
+            </div>
+
+            <button class="drawer-btn" data-tab="quality">Качество</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="container">
+
+            <!-- 1. ГЛАВНАЯ -->
+            <div class="tab-panel active" id="tab-home">
+                <div class="placeholder-card">
+                    <span class="badge">Главная</span>
+                    <h1 class="section-title">Главная страница</h1>
+                    <p class="section-desc">Макет главного экрана: слайдер с акциями, быстрые карточки разделов, режим работы и карта аптек.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box skeleton-wide">Слайдер главных баннеров и объявлений</div>
+                        <div class="skeleton-box">Карточка: Текущие акции</div>
+                        <div class="skeleton-box">Карточка: Дисконтная система</div>
+                        <div class="skeleton-box">Карточка: Фитобар</div>
+                        <div class="skeleton-box skeleton-wide">Интерактивная карта аптек</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. О НАС (О компании) -->
+            <div class="tab-panel" id="tab-about">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                                                <button class="subtab-pill active" data-tab="about">О компании</button>
+                        <button class="subtab-pill" data-tab="about-awards">Награды и документы</button>
+                    </div>
+                    <h2 class="section-title">О нас</h2>
+                    <p class="section-desc">История сети «Для Вас» (20+ лет работы), ценности и фотографии аптек.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Блок истории аптечной сети</div>
+                        <div class="skeleton-box">Цифры и достижения</div>
+                        <div class="skeleton-box skeleton-wide">Галерея фотографий фасадов и залов</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2.1 О НАС -> НАГРАДЫ И ДОКУМЕНТЫ -->
+            <div class="tab-panel" id="tab-about-awards">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill" data-tab="about">О компании</button>
+                        <button class="subtab-pill active" data-tab="about-awards">Награды и документы</button>
+                    </div>
+                    <h2 class="section-title">Награды и благодарности</h2>
+                    <p class="section-desc">Дипломы, грамоты, сертификаты и официальные документы аптечной сети.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Скан документа / грамоты #1</div>
+                        <div class="skeleton-box">Скан документа / грамоты #2</div>
+                        <div class="skeleton-box">Скан документа / грамоты #3</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. НОВОСТИ -->
+            <div class="tab-panel" id="tab-news">
+                <div class="placeholder-card">
+                    <span class="badge">Новости</span>
+                    <h2 class="section-title">Новости сети</h2>
+                    <p class="section-desc">Актуальные события, график работы в праздничные дни, открытие новых пунктов.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Новость #1</div>
+                        <div class="skeleton-box">Новость #2</div>
+                        <div class="skeleton-box">Новость #3</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. НОВИНКИ -->
+            <div class="tab-panel" id="tab-new-items">
+                <div class="placeholder-card">
+                    <span class="badge">Новинки</span>
+                    <h2 class="section-title">Новинки ассортимента</h2>
+                    <p class="section-desc">Новые поступления лечебной косметики, витаминов, БАДов и медтехники.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Карточка новинки #1</div>
+                        <div class="skeleton-box">Карточка новинки #2</div>
+                        <div class="skeleton-box">Карточка новинки #3</div>
+                        <div class="skeleton-box">Карточка новинки #4</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5.1 АКЦИИ -> НИЖНЕВАРТОВСК -->
+            <div class="tab-panel" id="tab-promos-nv">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill active" data-tab="promos-nv">Нижневартовск</button>
+                        <button class="subtab-pill" data-tab="promos-langepas">Лангепас</button>
+                        <button class="subtab-pill" data-tab="promos-megion">Мегион</button>
+                    </div>
+                    <h2 class="section-title">Акции — г. Нижневартовск</h2>
+                    <p class="section-desc">Специальные предложения и скидки в аптеках Нижневартовска.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Акционный баннер Нижневартовск #1</div>
+                        <div class="skeleton-box">Акционный баннер Нижневартовск #2</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5.2 АКЦИИ -> ЛАНГЕПАС -->
+            <div class="tab-panel" id="tab-promos-langepas">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill" data-tab="promos-nv">Нижневартовск</button>
+                        <button class="subtab-pill active" data-tab="promos-langepas">Лангепас</button>
+                        <button class="subtab-pill" data-tab="promos-megion">Мегион</button>
+                    </div>
+                    <h2 class="section-title">Акции — г. Лангепас</h2>
+                    <p class="section-desc">Специальные предложения и скидки в аптеках Лангепаса.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Акционный баннер Лангепас #1</div>
+                        <div class="skeleton-box">Акционный баннер Лангепас #2</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5.3 АКЦИИ -> МЕГИОН -->
+            <div class="tab-panel" id="tab-promos-megion">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill" data-tab="promos-nv">Нижневартовск</button>
+                        <button class="subtab-pill" data-tab="promos-langepas">Лангепас</button>
+                        <button class="subtab-pill active" data-tab="promos-megion">Мегион</button>
+                    </div>
+                    <h2 class="section-title">Акции — г. Мегион</h2>
+                    <p class="section-desc">Специальные предложения и скидки в аптеках Мегиона.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Акционный баннер Мегион #1</div>
+                        <div class="skeleton-box">Акционный баннер Мегион #2</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. СИСТЕМА СКИДОК -->
+            <div class="tab-panel" id="tab-discounts">
+                <div class="placeholder-card">
+                    <span class="badge">Система скидок</span>
+                    <h2 class="section-title">Дисконтная программа</h2>
+                    <p class="section-desc">Условия получения дисконтной карты, социальные часы и льготы.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Визуал дисконтной карты и правила</div>
+                        <div class="skeleton-box">Таблица процентов и льготных категорий</div>
+                    </div>
+                </div>
+            </div>
+                        <!-- 7. ФИТОБАР -->
+            <div class="tab-panel" id="tab-phytobar">
+                <div class="placeholder-card">
+                    <span class="badge">Фитобар</span>
+                    <h2 class="section-title">Фитобар</h2>
+                    <p class="section-desc">Кислородные коктейли, алтайские травяные сборы и фиточаи.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Фото и описание кислородных коктейлей</div>
+                        <div class="skeleton-box">Ассортимент фиточаев и сборов</div>
+                        <div class="skeleton-box">Адреса аптек, где работает фитобар</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. ВАКАНСИИ -->
+            <div class="tab-panel" id="tab-vacancies">
+                <div class="placeholder-card">
+                    <span class="badge">Вакансии</span>
+                    <h2 class="section-title">Вакансии</h2>
+                    <p class="section-desc">Приглашаем провизоров, фармацевтов, интернов и выпускников.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Карточка вакансии: Провизор / Фармацевт</div>
+                        <div class="skeleton-box">Условия: ЗП от 45 000 ₽, оплата жилья, обучение</div>
+                        <div class="skeleton-box">Контакты отдела кадров и быстрый отклик</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9.1 КОНТАКТЫ -> ПАРТНЕРАМ -->
+            <div class="tab-panel" id="tab-contacts-partners">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill active" data-tab="contacts-partners">Партнерам</button>
+                        <button class="subtab-pill" data-tab="contacts-clients">Клиентам (Адреса)</button>
+                        <button class="subtab-pill" data-tab="contacts-feedback">Жалобы и предложения</button>
+                    </div>
+                    <h2 class="section-title">Контакты для партнеров</h2>
+                    <p class="section-desc">Информация для поставщиков, арендодателей и коммерческих предложений.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Контакты отдела закупок и офиса</div>
+                        <div class="skeleton-box">Реквизиты организации</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9.2 КОНТАКТЫ -> КЛИЕНТАМ -->
+            <div class="tab-panel" id="tab-contacts-clients">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill" data-tab="contacts-partners">Партнерам</button>
+                        <button class="subtab-pill active" data-tab="contacts-clients">Клиентам (Адреса)</button>
+                        <button class="subtab-pill" data-tab="contacts-feedback">Жалобы и предложения</button>
+                    </div>
+                    <h2 class="section-title">Адреса и телефоны аптек</h2>
+                    <p class="section-desc">Справочник филиалов в Нижневартовске, Лангепасе и Мегионе.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Карточка аптеки #1 (Адрес, телефон, часы работы)</div>
+                        <div class="skeleton-box">Карточка аптеки #2 (Адрес, телефон, часы работы)</div>
+                        <div class="skeleton-box skeleton-wide">Общая карта всех точек сети</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9.3 КОНТАКТЫ -> КЛИЕНТАМ -> ЖАЛОБЫ И ПРЕДЛОЖЕНИЯ -->
+            <div class="tab-panel" id="tab-contacts-feedback">
+                <div class="placeholder-card">
+                    <div class="subtabs-bar">
+                        <button class="subtab-pill" data-tab="contacts-partners">Партнерам</button>
+                        <button class="subtab-pill" data-tab="contacts-clients">Клиентам (Адреса)</button>
+                        <button class="subtab-pill active" data-tab="contacts-feedback">Жалобы и предложения</button>
+                    </div>
+                    <h2 class="section-title">Жалобы и предложения</h2>
+                    <p class="section-desc">Прямая связь с руководством аптечной сети для улучшения качества обслуживания.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box skeleton-wide">Форма отправки обращения (Имя, телефон/почта, аптека, текст сообщения)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. КАЧЕСТВО -->
+            <div class="tab-panel" id="tab-quality">
+                <div class="placeholder-card">
+                    <span class="badge">Качество</span>
+                    <h2 class="section-title">Контроль качества</h2>
+                    <p class="section-desc">Лицензии на фармацевтическую деятельность, стандарты хранения и гарантии подлинности препаратов.</p>
+                    <div class="skeleton-grid">
+                        <div class="skeleton-box">Сканы лицензий и сертификатов</div>
+                        <div class="skeleton-box">Памятка о системе контроля качества</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">АПТЕКА <span>«Для Вас»</span></div>
+                    <p class="footer-text">Аптечная сеть в Нижневартовске, Лангепасе и Мегионе. Более 20 лет заботимся о вашем здоровье.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-pill" target="_blank">ВКонтакте</a>
+                        <a href="mailto:info@aptekanv.ru" class="social-pill">info@aptekanv.ru</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Покупателям</h4>
+                    <ul class="footer-links">
+                        <li><button class="footer-link-btn" data-tab="promos-nv">Акции (Нижневартовск)</button></li>
+                        <li><button class="footer-link-btn" data-tab="promos-langepas">Акции (Лангепас)</button></li>
+                        <li><button class="footer-link-btn" data-tab="promos-megion">Акции (Мегион)</button></li>
+                        <li><button class="footer-link-btn" data-tab="discounts">Система скидок</button></li>
+                        <li><button class="footer-link-btn" data-tab="phytobar">Фитобар</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Компания</h4>
+                    <ul class="footer-links">
+                        <li><button class="footer-link-btn" data-tab="about">О нас</button></li>
+                        <li><button class="footer-link-btn" data-tab="about-awards">Награды и документы</button></li>
+                        <li><button class="footer-link-btn" data-tab="vacancies">Вакансии (ЗП от 45 000 ₽)</button></li>
+                        <li><button class="footer-link-btn" data-tab="contacts-partners">Партнерам</button></li>
+                        <li><button class="footer-link-btn" data-tab="contacts-feedback">Жалобы и предложения</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Справочная служба</h4>
+                    <a href="tel:+73466422180" class="footer-phone">8 (3466) 42-21-80</a>
+                    <p class="footer-text">г. Нижневартовск, ХМАО — Югра</p>
+                    <p class="footer-note">Режим работы в праздничные дни уточняйте по телефону конкретной аптеки.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-warning">ИМЕЮТСЯ ПРОТИВОПОКАЗАНИЯ. НЕОБХОДИМА КОНСУЛЬТАЦИЯ СПЕЦИАЛИСТА.</div>
+                <div class="footer-copy">© 2026 Аптечная сеть «Для Вас». Все права защищены.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
